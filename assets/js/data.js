@@ -67,8 +67,8 @@ const GRANTS = [
     ko: "시공간·구조 데이터 이질성을 위한 혼합효과 기호회귀(MESR) 기반 통합 인프라 관리 프레임워크 개발 (5년)",
     en: "Integrated Infrastructure Management Framework Based on Mixed-Effects Symbolic Regression (MESR) for Spatiotemporal and Structural Data Heterogeneity (5 years)" },
   { period: "2025.01 – 2027.12", pi: "PI", agency: "KRISS",
-    ko: "실시간 데이터 통합 역해석 기반 디지털 트윈 시공 방법론 개발",
-    en: "Digital Twin Construction Methodology Based on Real-Time Data-Integrated Inverse Analysis" },
+    ko: "실시간 데이터 통합 역해석 기반 디지털 트윈 구축 자동화 및 갱신 방법론 개발",
+    en: "Methodology for Automated Construction and Updating of Digital Twins Based on Real-Time Data-Integrated Inverse Analysis" },
   { period: "2025.11 – 2025.12", pi: "PI", agency: "KICT", ko: "중소규모 노후교량 내하성능평가 (학술용역)", en: "Load-carrying capacity evaluation of small/medium aged bridges (contract research)" },
   { period: "2025.10 – 2025.12", pi: "PI", agency: "KAERI", ko: "가속도계 기반 RCP 신호분석 및 상태평가를 위한 시간-주파수 변환의 최적 커널 (학술용역)", en: "Optimal time-frequency kernel for accelerometer-based RCP signal analysis and condition assessment" },
   { period: "2025.03 – 2025.10", pi: "PI", agency: "KAERI", ko: "가속도계 기반 혁신형 SMR 차수 분석 (학술용역)", en: "Accelerometer-based order analysis for innovative SMR" },
@@ -86,7 +86,7 @@ const NEWS = [
   { date: "2025-12", ko: "해양수산부 기술자문위원(제7기), 서울교통공사 기술자문위원 위촉", en: "Appointed to the technical advisory committees of the Ministry of Oceans and Fisheries and Seoul Metro" },
   { date: "2025-09", ko: "진승섭 교수, 세종대학교 건설환경공학과 학과장 부임", en: "Prof. Jin appointed Chair of the Dept. of Civil and Environmental Engineering, Sejong University" },
   { date: "2025-09", ko: "한국구조물진단유지관리공학회 논문상 수상", en: "KSMI Best Paper Award" },
-  { date: "2025-01", ko: "KRISS 디지털 트윈 시공 방법론 과제 시작", en: "KRISS digital-twin construction project starts" },
+  { date: "2025-01", ko: "KRISS 디지털 트윈 구축 자동화 및 갱신 방법론 과제 시작", en: "KRISS project on automated construction and updating of digital twins starts" },
   { date: "2024-11", ko: "2024 스마트건설 챌린지 경진대회 혁신상 수상 (도로 분야)", en: "Innovation Award, 2024 Smart Construction Challenge (road category)" },
   { date: "2024-08", ko: "자율 케이블 모니터링 기술 통상실시 계약 (KICT–㈜이노온)", en: "License agreement for autonomous cable-monitoring technology (KICT – Innoon Co.)" },
   { date: "2024-07", ko: "모드차수 자동산출 프로그램 기술이전 (세종대–㈜이노온)", en: "Technology transfer of the modal-order identification program (Sejong Univ. – Innoon Co.)" },
@@ -105,7 +105,7 @@ const ACTIVITIES = [
 
 const AWARDS = [
   { d: "2026.02", ko: "2025학년도 우수강의 교수상 — 세종대학교 총장", en: "Excellent Teaching Professor Award (AY 2025) — President of Sejong University" },
-  { d: "2025.09", ko: "논문상 — 한국구조물진단유지관리공학회. ‘IoT 및 도메인 지식 기반 교량 케이블 모니터링 자동화 시스템 구축 연구’", en: "Best Paper Award — Korea Institute for Structural Maintenance and Inspection (KSMI): IoT- and domain-knowledge-based automated bridge-cable monitoring system" },
+  { d: "2025.09", ko: "논문상 — 한국구조물진단유지관리공학회. “IoT 및 도메인 지식 기반 교량 케이블 모니터링 자동화 시스템 구축 연구”", en: "Best Paper Award — Korea Institute for Structural Maintenance and Inspection (KSMI): IoT- and domain-knowledge-based automated bridge-cable monitoring system" },
   { d: "2024.11", ko: "2024 스마트건설 챌린지 경진대회 혁신상(도로 분야) — 한국도로공사 사장 (㈜이노온·한국건설기술연구원·세종대학교 산학협력단)", en: "2024 Smart Construction Challenge, Innovation Award (road category) — President of Korea Expressway Corporation (with Innoon Co., KICT and Sejong Univ. Industry-Academic Cooperation Foundation)" },
   { d: "2022.06", ko: "우수 신진연구자(연구창조) 표창 — 국가과학기술연구회(NST) 이사장", en: "Outstanding Young Researcher (Research Creation) Commendation — Chairperson, National Research Council of Science & Technology (NST)" },
   { d: "2022.01", ko: "연말포상 우수연구상(논문) — 한국건설기술연구원장", en: "Excellent Research Award (paper), year-end awards — President of KICT" },
@@ -113,7 +113,7 @@ const AWARDS = [
 
 const TECH = [
   { d: "2024.08", ko: "첨두 자동추정 기반 자율 케이블 모니터링 기술(특허 출원 10-2023-0142807 및 소프트웨어) 통상실시 — 한국건설기술연구원 → ㈜이노온", en: "Non-exclusive license of autonomous cable-monitoring technology based on automated peak picking (patent application 10-2023-0142807 and software) — KICT → Innoon Co." },
-  { d: "2024.07", ko: "‘케이블 장력 추정을 위한 도메인지식 기반 모드차수 자동산출 프로그램’(프로그램등록 C-2024-023929) 통상실시 — 세종대학교 산학협력단 → ㈜이노온", en: "Non-exclusive license of the domain-knowledge-based modal-order identification program for cable-tension estimation (software registration C-2024-023929) — Sejong Univ. → Innoon Co." },
+  { d: "2024.07", ko: "“케이블 장력 추정을 위한 도메인지식 기반 모드차수 자동산출 프로그램”(프로그램등록 C-2024-023929) 통상실시 — 세종대학교 산학협력단 → ㈜이노온", en: "Non-exclusive license of the domain-knowledge-based modal-order identification program for cable-tension estimation (software registration C-2024-023929) — Sejong Univ. → Innoon Co." },
 ];
 
 /* 학습·연구 자료: 각각 GitHub Pages로 공개된 사이트. cat: r=연구자료, u=학부 강의, g=대학원 강의 */

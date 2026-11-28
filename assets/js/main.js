@@ -18,6 +18,7 @@
 
   // ---- publications ----
   let typeFilter = 'all', query = '';
+  const SCIE_URL = RES_BASE + 'seungsab-DBSIS-paper-tutorials/';
   const TAG = { j: 'SCI(E)', d: 'KR', p: 'Patent' };
   const markMe = (c) => c.replace(/S\.S\. Jin(\*?)/g, '<span class="me">S.S. Jin$1</span>');
   const yearOrder = (y) => (y === 'Under review' ? 9999 : y);
@@ -29,14 +30,15 @@
     let html = '', last = null;
     for (const p of items) {
       if (p.y !== last) { html += `<div class="yr">${p.y}</div>`; last = p.y; }
-      html += `<div class="pub"><span class="tag ${p.t}">${TAG[p.t]}</span>${markMe(p.c)}</div>`;
+      const tag = p.t === 'j' ? `<a class="tag j" href="${SCIE_URL}" target="_blank" rel="noopener" title="SCIE paper tutorials">${TAG[p.t]}</a>` : `<span class="tag ${p.t}">${TAG[p.t]}</span>`;
+      html += `<div class="pub">${tag}${markMe(p.c)}</div>`;
     }
     $('#pubList').innerHTML = html || '<p class="note">No results.</p>';
-    $('#pubCount').textContent = items.length + ' items';
   }
   document.querySelectorAll('.chip:not(.chip2)').forEach(b => b.onclick = () => {
     document.querySelectorAll('.chip:not(.chip2)').forEach(x => x.classList.remove('on'));
     b.classList.add('on'); typeFilter = b.dataset.t; renderPubs();
+    if (b.dataset.t === 'j') window.open(SCIE_URL, '_blank', 'noopener');
   });
   $('#q').oninput = (e) => { query = e.target.value.trim().toLowerCase(); renderPubs(); };
 

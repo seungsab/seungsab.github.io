@@ -161,3 +161,5 @@ h3.sub::before{content:"";width:5px;height:20px;background:var(--gold);border-ra
 footer{background:var(--slate);color:#cfd5dc;padding:36px 0;font-size:14px}
 footer a{color:var(--gold)}
 .note{font-size:13px;color:var(--muted);margin-top:10px}
+a.tag{color:#fff}
+a.tag:hover{text-decoration:none;filter:brightness(1.15)}

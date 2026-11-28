@@ -13,7 +13,7 @@ const ROLES = [
 ];
 
 const MEMBERS = [
-  { role: "pi", ko: "진승섭", en: "Seung-Seop Jin", topic_ko: "Assistant Professor", topic_en: "Assistant Professor", email: "seungsab@sejong.ac.kr", photo: "assets/img/profile.jpg" },
+  { role: "pi", ko: "진승섭", en: "Seung-Seop Jin", topic_ko: "Principal Investigator", topic_en: "Principal Investigator", email: "seungsab@sejong.ac.kr", photo: "assets/img/profile.jpg" },
   { role: "phd", en: "Hieu" },
   { role: "ms", ko: "정재석" },
   { role: "int", ko: "김재헌" },
