@@ -94,6 +94,23 @@
       </ul>
     </div>
   </div>
+
+  <!-- Data science for intelligent infrastructures (intro deck slide 2) -->
+  <div class="dsblock">
+    <h3 class="sub"><span lang="ko">건설환경 분야에 적용하는 데이터 과학</span><span lang="en">Data Science for Intelligent Infrastructures</span></h3>
+    <div class="ds">
+      <figure><img class="zoom" src="assets/img/slide2.jpg" alt="Research Interest: Data Science for Intelligent infrastructures"><figcaption><span lang="ko">관심 연구 — 문제(Problems)에서 해법(Solution)까지 (이미지를 누르면 확대)</span><span lang="en">Research interests — from Problems to Solution (click to enlarge)</span></figcaption></figure>
+      <div>
+        <p><span lang="ko">구조물 노후화, 자연재해 증가, 기후변화 같은 <b>건설환경 분야의 문제</b>를 풀기 위해, 서로 다른 전문 영역인 <b>데이터</b>, <b>기계학습</b>, <b>과학 컴퓨팅</b>을 구조공학 도메인 지식·사전 정보와 결합합니다. 목표는 복잡한 불확실성 속에서도 스스로 판단하는 <b>자율 지능형 구조물(Intelligent Structure with Autonomous system)</b>입니다.</span>
+        <span lang="en">To address <b>civil and environmental problems</b> such as deteriorating structures, more frequent natural hazards and climate change, we combine three specializations — <b>data</b>, <b>machine learning</b> and <b>scientific computing</b> — with structural-engineering domain knowledge and prior information. The goal is an <b>intelligent structure with autonomous systems</b> that works under complex uncertainties.</span></p>
+        <ul class="dslist">
+          <li><b><span lang="ko">데이터</span><span lang="en">Data</span></b><span lang="ko">스마트 센싱(무선 스마트 센서, 광섬유), 데이터 융합, 시스템 식별·신호처리로 인프라 데이터를 획득·가공</span><span lang="en">Smart sensing (wireless smart sensors, optical fiber), data fusion, system identification and signal processing to acquire and refine infrastructure data</span></li>
+          <li><b><span lang="ko">기계학습·AI</span><span lang="en">Machine Learning &amp; AI</span></b><span lang="ko">커널 기법, 클러스터링, 이상 탐지, 다중 충실도·대리모델로 진단과 예지(PHM)</span><span lang="en">Kernel methods, clustering, anomaly detection, multi-fidelity and surrogate modeling for diagnostics and prognostics (PHM)</span></li>
+          <li><b><span lang="ko">과학 컴퓨팅</span><span lang="en">Scientific Computing</span></b><span lang="ko">베이지안 분석, 불확실성 정량화·전파, 샘플링, 최적화로 시뮬레이션 기반 의사결정</span><span lang="en">Bayesian analysis, uncertainty quantification and propagation, sampling and optimization for simulation-based decision-making</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </div></section>
 
 <!-- RESEARCH -->
@@ -101,20 +118,45 @@
   <h2 class="sec"><span lang="ko">연구 분야</span><span lang="en">Research</span></h2>
   <p class="lead"><span lang="ko">선제적 유지관리(Proactive Maintenance)를 목표로, 데이터 획득 → 자율 모니터링 → 데이터·모델 융합 기반 성능 예측과 의사결정 지원까지 이어지는 연구를 수행합니다.</span>
   <span lang="en">Toward proactive maintenance, our work spans advanced data acquisition, autonomous monitoring, and data-model fusion for performance prognosis and decision support.</span></p>
+  <!-- Research pipeline (intro deck slide 3) -->
+  <h3 class="sub"><span lang="ko">연구 파이프라인: Data-based Structural Intelligence System</span><span lang="en">Research Pipeline: Data-based Structural Intelligence System</span></h3>
+  <figure class="pipefig"><img class="zoom" src="assets/img/slide3.jpg" alt="Data Mining → Data Modeling → Model Use"><figcaption><span lang="ko">연구 내용 슬라이드 (이미지를 누르면 확대)</span><span lang="en">Research-content slide (click to enlarge)</span></figcaption></figure>
+  <div class="pipe">
+    <div class="stage"><div class="st">Data Mining</div>
+      <p class="q"><span lang="ko">어떻게 스마트하게 데이터를 수집·분석할까? (스마트 센싱 등)</span><span lang="en">How can we collect and analyze data smartly? (smart sensing, etc.)</span></p>
+      <ul><li>Data-fusion</li><li>NDT sampling</li><li>Automation for data analysis</li><li>Surrogate modeling</li></ul>
+      <div class="links"><a href="#t1" class="bd">1</a><a href="#t2" class="bd">2</a><a href="#t3" class="bd">3</a></div></div>
+    <div class="arrow">➜</div>
+    <div class="stage"><div class="st">Data Modeling</div>
+      <p class="q"><span lang="ko">수집한 데이터를 어떻게 예측 모델링할까? (모델링 자동화 등)</span><span lang="en">How can we build predictive models from the data? (automated modeling, etc.)</span></p>
+      <ul><li>Uncertainty quantification (UQ)</li><li>Self-learning for Gaussian process</li><li>Generalized residual assumption for Bayesian inference</li></ul>
+      <div class="links"><a href="#t1" class="bd">1</a><a href="#t4" class="bd">4</a></div></div>
+    <div class="arrow">➜</div>
+    <div class="stage"><div class="st">Model Use</div>
+      <p class="q"><span lang="ko">데이터와 모델의 오류·불확실성을 어떻게 의사결정에 고려할까? (불확실성 기반 의사결정)</span><span lang="en">How do we account for data and model errors and uncertainty in decisions? (uncertainty-based decision-making)</span></p>
+      <ul><li>Adaptive anomaly condition detection</li><li>Uncertainty propagation after UQ (forecasting)</li><li>FE model updating under model uncertainty</li></ul>
+      <div class="links"><a href="#t2" class="bd">2</a><a href="#t3" class="bd">3</a><a href="#t4" class="bd">4</a></div></div>
+  </div>
+  <p class="note" style="margin:6px 0 22px"><span lang="ko">단계 카드의 숫자는 아래 연구 분야 1–4와 연결됩니다.</span><span lang="en">The numbers on each stage link to research themes 1–4 below.</span></p>
+
   <div class="grid g2">
-    <div class="card theme"><div class="num">1</div><div>
+    <div class="card theme" id="t1"><div class="num">1</div><div>
+      <div class="stg"><span>Data Mining</span><span>Data Modeling</span></div>
       <h3><span lang="ko">스마트 센싱과 데이터 융합</span><span lang="en">Smart Sensing &amp; Data Fusion</span></h3>
       <p><span lang="ko">광섬유 센서(FBG, 분포형)와 무선 스마트 센서로 인프라를 계측하고, 이종 센서를 다중 충실도 가우시안 프로세스로 융합합니다.</span><span lang="en">Optical-fiber (FBG, distributed) and wireless smart sensing, with multi-fidelity Gaussian-process fusion of heterogeneous sensors.</span></p>
       <ul><li>Point + distributed strain data-fusion (MSSP 2021)</li><li>FBG &amp; DTS stay-cable strain monitoring (Eng. Struct.)</li></ul></div></div>
-    <div class="card theme"><div class="num">2</div><div>
+    <div class="card theme" id="t2"><div class="num">2</div><div>
+      <div class="stg"><span>Data Mining</span><span>Model Use</span></div>
       <h3><span lang="ko">자율 모니터링과 비파괴 검사</span><span lang="en">Autonomous Monitoring &amp; NDT</span></h3>
       <p><span lang="ko">사람의 개입 없는 모니터링을 위해 도메인 지식과 능동학습을 결합합니다. 사장교 케이블 자동 첨두 추출, 충격탄성파·비접촉 초음파 검사 자동화 등.</span><span lang="en">Combining domain knowledge with active learning for human-free monitoring: automated stay-cable peak picking, autonomous impact-echo and air-coupled ultrasonic inspection.</span></p>
       <ul><li>GP active learning for impact-echo (Autom. Constr. 2022)</li><li>Online anomaly detection for quay walls (Eng. Struct. 2025)</li></ul></div></div>
-    <div class="card theme"><div class="num">3</div><div>
+    <div class="card theme" id="t3"><div class="num">3</div><div>
+      <div class="stg"><span>Data Mining</span><span>Model Use</span></div>
       <h3><span lang="ko">역해석·모델 업데이팅·디지털 트윈</span><span lang="en">Inverse Analysis, Model Updating &amp; Digital Twin</span></h3>
       <p><span lang="ko">실시간 계측 데이터를 통합한 역해석과 유한요소모델 업데이팅, 대리모델 기반 최적화로 디지털 트윈 시공·관리 방법론을 개발합니다.</span><span lang="en">Real-time data-integrated inverse analysis, FE model updating and surrogate-based optimization toward digital-twin construction and management.</span></p>
       <ul><li>KRISS digital-twin construction (2025–2027)</li><li>Surrogate modeling &amp; kernel learning (ASOC, SMO)</li></ul></div></div>
-    <div class="card theme"><div class="num">4</div><div>
+    <div class="card theme" id="t4"><div class="num">4</div><div>
+      <div class="stg"><span>Data Modeling</span><span>Model Use</span></div>
       <h3><span lang="ko">불확실성 정량화·확률 기반 평가</span><span lang="en">Uncertainty Quantification &amp; Probabilistic Assessment</span></h3>
       <p><span lang="ko">베이지안 추론, MCMC, 라틴 하이퍼큐브·준몬테카를로 샘플링으로 구조물·원전 응답과 위험도를 평가하고, 예지 보전(PHM)에 적용합니다.</span><span lang="en">Bayesian inference, MCMC and (quasi-)Monte Carlo sampling for response and risk assessment of structures and nuclear plants, applied to PHM.</span></p>
       <ul><li>Adaptive MCMC for Bayesian inference (SIE 2019)</li><li>Progressive LHS for probabilistic risk assessment (2024)</li></ul></div></div>

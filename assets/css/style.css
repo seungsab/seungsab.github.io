@@ -125,6 +125,34 @@ a.res .go{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;co
 .lightbox img{max-width:100%;max-height:100%;background:#fff;border-radius:6px}
 @media (max-width:600px){.viewer{grid-template-columns:1fr}.viewer .nav{display:none}.thumbs{gap:6px}.thumbs button{font-size:11px}}
 
+/* data-science block + research pipeline */
+h3.sub{font-size:20px;margin:40px 0 14px;display:flex;align-items:center;gap:10px}
+h3.sub::before{content:"";width:5px;height:20px;background:var(--gold);border-radius:3px}
+.ds{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:start}
+@media (max-width:820px){.ds{grid-template-columns:1fr}}
+.ds figure,.pipefig{margin:0}
+.ds img,.pipefig img{width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;cursor:zoom-in;box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.ds figcaption,.pipefig figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+.ds p{margin:0 0 12px}
+.dslist{list-style:none;margin:0;padding:0}
+.dslist li{padding:9px 0;border-top:1px dashed var(--line);font-size:14.5px;color:var(--muted)}
+.dslist b{display:block;color:var(--crimson);font-size:14px;margin-bottom:2px}
+.pipefig{margin-bottom:18px}
+.pipe{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;gap:6px;align-items:stretch;margin-top:6px}
+@media (max-width:900px){.pipe{grid-template-columns:1fr}.pipe .arrow{transform:rotate(90deg);padding:2px 0}}
+.stage{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--crimson);border-radius:12px;padding:14px 16px}
+.stage .st{font-weight:800;font-size:17px;color:var(--crimson)}
+.stage .q{margin:4px 0 8px;font-size:14px;font-weight:600;color:var(--text)}
+.stage ul{margin:0;padding-left:18px;font-size:14px;color:var(--muted)}
+.stage .links{margin-top:10px;display:flex;gap:6px;align-items:center}
+.stage .links::before{content:"→ Theme";font-size:12px;color:var(--muted);margin-right:2px}
+.bd{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--crimson);color:#fff;font-weight:800;font-size:13px}
+.bd:hover{text-decoration:none;filter:brightness(1.15)}
+.arrow{display:grid;place-items:center;color:var(--gold);font-size:22px}
+.stg{margin-bottom:6px}
+.stg span{display:inline-block;font-size:11px;font-weight:800;padding:1px 8px;border-radius:99px;border:1px solid var(--crimson);color:var(--crimson);margin-right:5px}
+.card.theme{scroll-margin-top:80px}
+
 footer{background:var(--slate);color:#cfd5dc;padding:36px 0;font-size:14px}
 footer a{color:var(--gold)}
 .note{font-size:13px;color:var(--muted);margin-top:10px}

@@ -94,6 +94,7 @@
     if ($('#lb').classList.contains('open')) { if (e.key === 'ArrowRight') { showSlide(cur + 1); $('#lbImg').src = SLIDES[cur].src; } if (e.key === 'ArrowLeft') { showSlide(cur - 1); $('#lbImg').src = SLIDES[cur].src; } }
   });
   showSlide(0);
+  document.querySelectorAll('img.zoom').forEach(im => im.onclick = () => { $('#lbImg').src = im.src; $('#lb').classList.add('open'); });
 
   renderLists();
   renderPubs();
