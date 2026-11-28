@@ -15,8 +15,8 @@ const ROLES = [
 const MEMBERS = [
   { role: "pi", ko: "진승섭", en: "Seung-Seop Jin", topic_ko: "Assistant Professor", topic_en: "Assistant Professor", email: "seungsab@sejong.ac.kr", photo: "assets/img/profile.jpg" },
   { role: "phd", en: "Hieu" },
-  { role: "ms", ko: "문지혁" },
   { role: "ms", ko: "정재석" },
   { role: "int", ko: "김재헌" },
+  { role: "ug", ko: "문지혁", en: "Jihyeok Moon", topic_ko: "구조 건전성 모니터링, 대리모델", topic_en: "Structural health monitoring, Surrogate model", email: "albert0430@naver.com", photo: "m_91184350.jpg" },
   { role: "staff", ko: "문혜정" },
 ];
