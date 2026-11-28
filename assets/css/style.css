@@ -103,6 +103,12 @@ h2.sec::before{content:"";width:6px;height:28px;background:var(--crimson);border
 .person img{width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto 10px;border:3px solid var(--gold)}
 .person.empty{display:grid;place-items:center;border-style:dashed;color:var(--muted);min-height:200px}
 
+/* resources */
+a.res{display:block;color:var(--text);transition:transform .15s,border-color .15s,box-shadow .15s}
+a.res:hover{text-decoration:none;transform:translateY(-3px);border-color:var(--crimson);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+a.res h3{font-size:16.5px;line-height:1.4}
+a.res .go{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--crimson)}
+
 footer{background:var(--slate);color:#cfd5dc;padding:36px 0;font-size:14px}
 footer a{color:var(--gold)}
 .note{font-size:13px;color:var(--muted);margin-top:10px}

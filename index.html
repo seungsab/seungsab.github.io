@@ -17,6 +17,7 @@
   <nav>
     <a href="#about"><span lang="ko">소개</span><span lang="en">About</span></a>
     <a href="#research"><span lang="ko">연구</span><span lang="en">Research</span></a>
+    <a href="#resources"><span lang="ko">자료실</span><span lang="en">Resources</span></a>
     <a href="#publications"><span lang="ko">논문·특허</span><span lang="en">Publications</span></a>
     <a href="#projects"><span lang="ko">과제</span><span lang="en">Projects</span></a>
     <a href="#people"><span lang="ko">구성원</span><span lang="en">People</span></a>
@@ -104,8 +105,22 @@
   </div>
 </div></section>
 
+<!-- RESOURCES -->
+<section id="resources"><div class="wrap">
+  <h2 class="sec"><span lang="ko">연구·강의 자료실</span><span lang="en">Research &amp; Teaching Resources</span></h2>
+  <p class="lead"><span lang="ko">연구실이 만든 학습 자료(튜토리얼)와 강의 자료를 한곳에 모았습니다. 카드를 누르면 각 GitHub Pages 사이트가 새 탭에서 열립니다. 자료는 한/영 전환이 가능하고, 인터랙티브 데모와 슬라이드가 포함된 것도 있습니다.</span>
+  <span lang="en">Tutorials and course materials built by the lab, in one place. Each card opens its GitHub Pages site in a new tab. Pages are bilingual, and some include interactive demos and slide decks.</span></p>
+  <div class="filters">
+    <button class="chip chip2 on" data-c="all">All</button>
+    <button class="chip chip2" data-c="r"><span lang="ko">연구자료</span><span lang="en">Research</span></button>
+    <button class="chip chip2" data-c="u"><span lang="ko">학부 강의</span><span lang="en">Undergraduate</span></button>
+    <button class="chip chip2" data-c="g"><span lang="ko">대학원 강의</span><span lang="en">Graduate</span></button>
+  </div>
+  <div class="grid g3" id="resList"></div>
+</div></section>
+
 <!-- PUBLICATIONS -->
-<section id="publications"><div class="wrap">
+<section id="publications" class="alt"><div class="wrap">
   <h2 class="sec"><span lang="ko">논문 · 특허</span><span lang="en">Publications &amp; Patents</span></h2>
   <p class="lead"><span lang="ko">국제 SCI(E) 저널 34편(게재), 국내 저널 6편, 국제 특허 2건, 국내 특허 24건 등록. 아래는 주요 목록입니다. * = 교신저자</span>
   <span lang="en">34 SCI(E) journal papers, 6 domestic papers, 2 international and 24 domestic registered patents. Selected list below. * = corresponding author</span></p>
@@ -122,7 +137,7 @@
 </div></section>
 
 <!-- PROJECTS -->
-<section id="projects" class="alt"><div class="wrap">
+<section id="projects"><div class="wrap">
   <h2 class="sec"><span lang="ko">연구과제 · 대외활동</span><span lang="en">Projects &amp; Service</span></h2>
   <div class="grid g2" style="align-items:start">
     <div><h3><span lang="ko">연구과제</span><span lang="en">Grants</span></h3><ul class="tl grant" id="grantList"></ul></div>
@@ -136,7 +151,7 @@
 </div></section>
 
 <!-- PEOPLE -->
-<section id="people"><div class="wrap">
+<section id="people" class="alt"><div class="wrap">
   <h2 class="sec"><span lang="ko">구성원</span><span lang="en">People</span></h2>
   <div class="grid g4">
     <div class="card person"><img src="assets/img/profile.jpg" alt="Prof. Jin"><h3><span lang="ko">진승섭</span><span lang="en">Seung-Seop Jin</span></h3><p><span lang="ko">지도교수 · Assistant Professor</span><span lang="en">Principal Investigator</span></p><p style="margin-top:6px"><a href="mailto:seungsab@sejong.ac.kr">seungsab@sejong.ac.kr</a></p></div>
@@ -146,13 +161,13 @@
 </div></section>
 
 <!-- NEWS -->
-<section id="news" class="alt"><div class="wrap">
+<section id="news"><div class="wrap">
   <h2 class="sec"><span lang="ko">소식</span><span lang="en">News</span></h2>
   <ul class="tl" id="newsList"></ul>
 </div></section>
 
 <!-- JOIN -->
-<section id="join"><div class="wrap">
+<section id="join" class="alt"><div class="wrap">
   <h2 class="sec"><span lang="ko">연구실 참여 안내</span><span lang="en">Join Us</span></h2>
   <p class="lead"><span lang="ko">구조공학 문제를 데이터 과학으로 풀어 보고 싶은 대학원생·학부연구생을 환영합니다. 관심 분야와 간단한 이력을 이메일로 보내 주세요.</span>
   <span lang="en">We welcome graduate and undergraduate students interested in solving structural-engineering problems with data science. Please email your interests and a brief CV.</span></p>
@@ -164,7 +179,7 @@
 </div></section>
 
 <!-- CONTACT -->
-<section id="contact" class="alt"><div class="wrap">
+<section id="contact"><div class="wrap">
   <h2 class="sec"><span lang="ko">연락처</span><span lang="en">Contact</span></h2>
   <div class="card">
     <p style="color:var(--text)"><b>DBSIS Lab</b> — Department of Civil and Environmental Engineering, Sejong University<br>

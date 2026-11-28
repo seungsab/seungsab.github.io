@@ -92,6 +92,43 @@ const ACTIVITIES = [
   { ko: "International Journal of Concrete Structures and Materials, Editorial Board (2021–현재)", en: "Editorial Board, International Journal of Concrete Structures and Materials (2021–present)" },
 ];
 
+/* 학습·연구 자료: 각각 GitHub Pages로 공개된 사이트. cat: r=연구자료, u=학부 강의, g=대학원 강의 */
+const RES_BASE = "https://seungsab.github.io/";
+const RESOURCES = [
+  { cat: "r", repo: "femu-study", ko: "구조 FEM 베이지안 역해석 (FEMU)", en: "Bayesian Inverse Analysis for Structural FEM (FEMU)",
+    dko: "유한요소모델 개선과 베이지안 역해석 — 학습 자료 13편 + 연구 구상 2편", den: "FE model updating and Bayesian inverse analysis — 13 tutorials + 2 research-idea notes" },
+  { cat: "r", repo: "fem-study", ko: "유한요소법: 요소 하나에서 계측과의 비교까지", en: "The Finite Element Method: From One Element to Comparison with Measurement",
+    dko: "FEM 기초부터 계측 데이터 비교까지 11편", den: "11 tutorials from the single element to comparison with measured data" },
+  { cat: "r", repo: "System-identification", ko: "시스템 식별 학습 모듈", en: "System Identification Modules",
+    dko: "진동 데이터로부터 구조물 모델 얻기 — 이론, 출력 전용 모달 해석(OMA), 불확실성, 자동화", den: "Getting a structural model from vibration data — theory, OMA, uncertainty and automation" },
+  { cat: "r", repo: "Signal-Processing-and-Ridge-Extraction", ko: "신호처리에서 RCP 각속도 추정까지", en: "From Signal Processing to RCP Speed Estimation",
+    dko: "스펙트럼 추정, 시간-주파수 해석, 릿지 추출 기반 RCP 회전속도 추정 (3편)", den: "Spectral estimation, time-frequency analysis and ridge extraction for RCP speed estimation (3 tutorials)" },
+  { cat: "r", repo: "Structural-Dynamics", ko: "구조동역학: 운동방정식에서 지진응답까지", en: "Structural Dynamics: From Equations of Motion to Seismic Response",
+    dko: "구조동역학 강의 필기 기반 6편", den: "6 tutorials based on structural-dynamics lecture notes" },
+  { cat: "r", repo: "seungsab-DBSIS-paper-tutorials", ko: "구조 모니터링·불확실성·자동화 연구 논문 21편 (SCIE)", en: "21 SCIE Papers on Structural Monitoring, Uncertainty and Automation",
+    dko: "연구실 대표 SCIE 논문 21편을 학생이 학습할 수 있도록 정리", den: "Study guides for 21 representative SCIE papers from the lab" },
+
+  { cat: "u", repo: "Applied_mechanics1", ko: "응용역학1 사전학습", en: "Applied Mechanics 1 — Pre-study",
+    dko: "정역학 + 재료역학, 수업 전 미리 읽는 자료", den: "Statics + mechanics of materials, to read before class" },
+  { cat: "u", repo: "Applied_mechanics2", ko: "응용역학2 사전학습: 정역학에서 좌굴까지", en: "Applied Mechanics 2 Pre-class Study: From Statics to Buckling",
+    dko: "재료역학 강의노트를 주제별로 묶은 9편", den: "9 topic-wise tutorials from the lecture notes" },
+  { cat: "u", repo: "Structural-mechanics", ko: "구조공학 학습 자료: 하중에서 변위법까지", en: "Structural Engineering: From Loads to the Displacement Method",
+    dko: "구조공학 한 학기 전 범위 11편", den: "11 tutorials covering a full semester" },
+  { cat: "u", repo: "Concrete-Structural-Design", ko: "콘크리트구조설계 사전학습", en: "Concrete Structure Design: Pre-Study Tutorials",
+    dko: "설계기준·재료에서 보·기둥·슬래브 설계까지 7편", den: "7 tutorials from design codes and materials to beams, columns and slabs" },
+  { cat: "u", repo: "Engineering-Mathematics2", ko: "공업수학2 사전학습: 벡터 미적분에서 편미분방정식 수치해석까지", en: "Engineering Mathematics 2 Pre-study: From Vector Calculus to Numerical PDEs",
+    dko: "5편", den: "5 tutorials" },
+  { cat: "u", repo: "AI-Driven-Civil-and-Environmental-Data-Analytics", ko: "AI 건설환경 데이터분석 학습 자료", en: "AI-Driven Data Analysis in Civil & Environmental Engineering",
+    dko: "16편 (1–11편 사전학습 포함)", den: "16 tutorials (1–11 are pre-class study)" },
+
+  { cat: "g", repo: "Signal-Processing-and-Smart-Data-Analytics-for-Civil-Structures", ko: "건설구조신호처리: 신호처리·OMA 사전학습", en: "Signal Processing and OMA Pre-study for Structural Health Monitoring",
+    dko: "신호 취득·전처리에서 OMA까지 6편", den: "6 tutorials from signal acquisition and preprocessing to OMA" },
+  { cat: "g", repo: "Uncertainty-Quantification", ko: "불확실성 정량화·전파 사전학습", en: "Uncertainty Quantification and Propagation: Pre-study Guide",
+    dko: "확률·통계, 몬테카를로, 베이지안, 가우시안 프로세스 대리모델 (4편)", den: "Probability, Monte Carlo, Bayesian inference and GP surrogates (4 tutorials)" },
+  { cat: "g", repo: "Continuum-mechanics", ko: "연속체역학 사전학습: 벡터에서 구성방정식까지", en: "Continuum Mechanics Pre-study: From Vectors to Constitutive Models",
+    dko: "5편", den: "5 tutorials" },
+];
+
 const MEDIA = [
   { date: "2022.06.16", t: "How Autonomous Non-destructive testing can change the future Construction Scenery", u: "https://www.eurekalert.org/news-releases/956044" },
   { date: "2021.05.06", t: "AI is not perfect — Domain knowledge is a key in engineering", u: "https://www.eurekalert.org/news-releases/584646" },
