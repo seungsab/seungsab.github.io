@@ -163,3 +163,6 @@ footer a{color:var(--gold)}
 .note{font-size:13px;color:var(--muted);margin-top:10px}
 a.tag{color:#fff}
 a.tag:hover{text-decoration:none;filter:brightness(1.15)}
+
+a.ptitle{color:var(--text);border-bottom:1px dotted var(--crimson)}
+a.ptitle:hover{color:var(--crimson);text-decoration:none;border-bottom-style:solid}

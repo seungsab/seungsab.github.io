@@ -31,7 +31,8 @@
     for (const p of items) {
       if (p.y !== last) { html += `<div class="yr">${p.y}</div>`; last = p.y; }
       const tag = p.t === 'j' ? `<a class="tag j" href="${SCIE_URL}" target="_blank" rel="noopener" title="SCIE paper tutorials">${TAG[p.t]}</a>` : `<span class="tag ${p.t}">${TAG[p.t]}</span>`;
-      html += `<div class="pub">${tag}${markMe(p.c)}</div>`;
+      const body = p.u ? markMe(p.c).replace(/“([^”]+)”/, `<a class="ptitle" href="${p.u}" target="_blank" rel="noopener">“$1”</a>`) : markMe(p.c);
+      html += `<div class="pub">${tag}${body}</div>`;
     }
     $('#pubList').innerHTML = html || '<p class="note">No results.</p>';
   }
