@@ -39,6 +39,7 @@ const PUBS = [
   { y: 2014, t: "j", u: "https://doi.org/10.1088/0964-1726/23/3/037002", c: "H. Kim, S.S. Jin, S.J. Jang, and H.J. Jung*, “A performance-enhanced energy harvester for low frequency vibration utilizing a corrugated cantilevered beam”, <i>Smart Materials and Structures</i>, 23(3)." },
 
   // 국내 저널
+  { y: 2025, t: "d", u: "https://journal.kibse.or.kr/articles/article/Kgx2/", c: "J.S. Jung and S.S. Jin, “Comparative study for enhancing PCA-Based Anomaly Detection with Missing Values”, <i>Journal of Structure Research and Practice</i>, 3(2), 123-136." },
   { y: 2024, t: "d", u: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003089175", c: "J.Y. Min, Y.S. Park, T.R. Park, Y.S. Kil and S.S. Jin*, “Development of Autonomous Cable Monitoring System of Bridge based on IoT and Domain Knowledge (In Korean)”, <i>Journal of the Korea Institute for Structural Maintenance and Inspection</i>, 28(3), 66-73." },
   { y: 2023, t: "d", u: "https://doi.org/10.20481/kscdp.2023.10.1.1", c: "S.S. Jin, J.Y. Min*, Y.T. Kim and R.R. Kim, “Development of Online-learning based Adaptive Anomaly Detection Algorithm for Monitoring Data Analysis on Caisson Type Breakwater (In Korean)”, <i>Journal of Coastal Disaster Prevention</i>, 10(1), 1-12." },
   { y: 2021, t: "d", u: "https://doi.org/10.4334/jkci.2021.33.4.353", c: "J.H. Park, D.Y. Kim, S.H. Sim, J.Y. Hong, H.J. Choi*, S.S. Jin, “Water-cement ratio estimation of cementitious materials using electrochemical impedance spectroscopy and machine learning (In Korean)”, <i>Journal of Korea Concrete Institute</i>, 33(4), 353-361." },
@@ -47,6 +48,12 @@ const PUBS = [
   { y: 2019, t: "d", u: "https://doi.org/10.4334/jkci.2019.31.6.545", c: "S.L. Cha and S.S. Jin*, “Multi-model Averaging Method for Time-dependent Deformation in Concrete (In Korean)”, <i>Journal of Korea Concrete Institute</i>, 31(6), 545-555." },
 
   // 특허 (국제 등록 2건 + 국내 등록 중 최근 일부)
+  { y: 2024, t: "p", c: "지역별 군집 효과를 고려한 비래염분 추정 시스템 및 방법, 출원번호 10-2024-0133793 (출원)." },
+  { y: 2023, t: "p", c: "사장교 케이블 모니터링을 위한 도메인 지식-기반 자동화 시스템, 출원번호 10-2023-0142807 (출원)." },
+  { y: 2023, t: "p", c: "S.S. Jin, J.Y. Min, Y.S. Park, “콘크리트 비파괴검사를 위한 초음파 TOF 추정 자동화 장치 및 방법”, 출원번호 10-2021-0135262 (등록 2023.08.16)." },
+  { y: 2019, t: "p", c: "H.J. Jung and S.S. Jin, “외부환경 변동을 고려한 적응적 다변량 통계적 공정 모니터링 기반 구조물 건전성 평가 방법”, 제 10-1988956호 (2019.06.04), 출원번호 10-2016-0165342." },
+  { y: 2018, t: "p", c: "S.S. Jin, S.L. Cha and J.H. Kim, “콘크리트 크리프 예측 모델 생성 방법 및 장치”, 제 10-1866491호 (2018.06.04), 출원번호 10-2017-0134059." },
+  { y: 2016, t: "p", c: "H.J. Jung*, S.S. Jin, and J.H. Lee, “구조물 상태 평가를 위한 크리깅 모델 기반 순차적 샘플링 방법”, 제 10-1633360호 (2016.06.20), 출원번호 10-2015-0004213." },
   { y: 2021, t: "p", c: "H.Y. Kim, K.T. Koh, G.S. Ryu, G.H. An, D.W. Seo and S.S. Jin, “Anchor pin for placing shotcrete and fixing textile grid and method of construction textile grid reinforced shotcrete using the same”, US 11,193,278 B2 (2021.12.07)." },
   { y: 2020, t: "p", c: "H.Y. Kim and S.S. Jin, “System and Method for Reinforced concrete structure employing Carbon Fiber Textile grid as both Reinforcement member and Anode”, US 10,822,706 B2 (2020.11.03)." },
   { y: 2023, t: "p", c: "S.Y. Lee, S.S. Jin, Y.S. Park, N.G. Kim, T.Y. Yoo, J.H. Bae, “와이어 기반의 무인체 위치제어 시스템과 3축 자유도 카메라 시스템을 이용한 교량 하면 점검용 영상 취득 방법”, 제 10-2611929호 (2023.12.05)." },
