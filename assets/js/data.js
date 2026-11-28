@@ -79,9 +79,11 @@ const GRANTS = [
 ];
 
 const NEWS = [
+  { date: "2026-04", ko: "KAIA 과제 시작: 스마트 점검/진단 및 측량 기술 성능평가체계 개발 (Co-PI, 2026.04–2029.12)", en: "KAIA project begins: performance evaluation framework for smart inspection/diagnosis and surveying technologies (Co-PI, Apr 2026 – Dec 2029)" },
   { date: "2026-03", ko: "NRF 5년 과제(MESR 기반 통합 인프라 관리 프레임워크) 시작", en: "NRF 5-year project on MESR-based integrated infrastructure management begins" },
   { date: "2026-02", ko: "진승섭 교수, 2025학년도 우수강의 교수상 수상 (세종대학교)", en: "Prof. Jin receives the Excellent Teaching Professor Award for AY 2025 (Sejong University)" },
   { date: "2025-12", ko: "해양수산부 기술자문위원(제7기), 서울교통공사 기술자문위원 위촉", en: "Appointed to the technical advisory committees of the Ministry of Oceans and Fisheries and Seoul Metro" },
+  { date: "2025-09", ko: "진승섭 교수, 세종대학교 건설환경공학과 학과장 부임", en: "Prof. Jin appointed Chair of the Dept. of Civil and Environmental Engineering, Sejong University" },
   { date: "2025-09", ko: "한국구조물진단유지관리공학회 논문상 수상", en: "KSMI Best Paper Award" },
   { date: "2025-01", ko: "KRISS 디지털 트윈 시공 방법론 과제 시작", en: "KRISS digital-twin construction project starts" },
   { date: "2024-11", ko: "2024 스마트건설 챌린지 경진대회 혁신상 수상 (도로 분야)", en: "Innovation Award, 2024 Smart Construction Challenge (road category)" },
