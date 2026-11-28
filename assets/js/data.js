@@ -79,6 +79,7 @@ const GRANTS = [
 ];
 
 const NEWS = [
+  { date: "2026-03", ko: "국토교통부 중앙건설기술심의위원회 설계심의분과위원 위촉 (제16기, 2026.03–2027.02; 제15기 2025.03–2026.02 활동)", en: "Appointed to the MOLIT Central Construction Technology Review Committee, design review subcommittee (16th term, Mar 2026 – Feb 2027; served the 15th term, Mar 2025 – Feb 2026)" },
   { date: "2026-04", ko: "KAIA 과제 시작: 스마트 점검/진단 및 측량 기술 성능평가체계 개발 (Co-PI, 2026.04–2029.12)", en: "KAIA project begins: performance evaluation framework for smart inspection/diagnosis and surveying technologies (Co-PI, Apr 2026 – Dec 2029)" },
   { date: "2026-03", ko: "NRF 5년 과제(MESR 기반 통합 인프라 관리 프레임워크) 시작", en: "NRF 5-year project on MESR-based integrated infrastructure management begins" },
   { date: "2026-02", ko: "진승섭 교수, 2025학년도 우수강의 교수상 수상 (세종대학교)", en: "Prof. Jin receives the Excellent Teaching Professor Award for AY 2025 (Sejong University)" },
