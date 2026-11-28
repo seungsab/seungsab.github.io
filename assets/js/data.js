@@ -3,7 +3,6 @@
 
 const PUBS = [
   // t: j = 국제 SCI(E) 저널, d = 국내 저널, p = 특허
-  { y: "Under review", t: "j", c: "S.S. Jin and H.J. Choi*, “Distance-Efficient Gaussian Process Active Learning with Bandit-based Adaptive Scheduling for Autonomous Impact Echo Inspection”, Under Review." },
   { y: 2027, t: "j", c: "S.S. Jin*, S.T. Kim, Y.S. Park, Y.H. Park and S.H. Park, “Quantifying the Limits of Single-Point Temperature Compensation for Stay-Cable Strain Monitoring with In-Strand Co-Located FBG and Distributed Temperature Sensing”, <i>Engineering Structures</i>, 372, 124172." },
   { y: 2027, t: "j", c: "S.S. Jin, J.W. Park, W.J. Choi and J.B. Lee*, “Specimen-Level Evaluation of Machine-Learning-Based Eddy-Current Testing for Chromium Coating Thickness Estimation in Accident-Tolerant Fuel Cladding”, <i>Nuclear Engineering and Technology</i>, 59, 104845." },
   { y: 2026, t: "j", c: "S.S. Jin, R.R. Kim, Y.S. Park, and J.Y. Min*, “Fully automated air-coupled ultrasonic inspection of concrete infrastructure via multi-sensor time-warping alignment”, <i>Computer-Aided Civil and Infrastructure Engineering</i>, 50, 1001148." },
