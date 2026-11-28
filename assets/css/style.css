@@ -101,6 +101,11 @@ h2.sec::before{content:"";width:6px;height:28px;background:var(--crimson);border
 /* people */
 .person{text-align:center}
 .person img{width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto 10px;border:3px solid var(--gold)}
+.person .avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 10px;border:3px solid var(--gold);background:var(--bg2);color:var(--crimson);display:grid;place-items:center;font-size:44px;font-weight:800}
+.person .topic{font-size:13.5px}
+.person .mail{margin-top:4px!important;font-size:13px}
+h3.sub small{color:var(--muted);font-weight:600;font-size:14px;margin-left:4px}
+#peopleList h3.sub:first-child{margin-top:0}
 .person.empty{display:grid;place-items:center;border-style:dashed;color:var(--muted);min-height:200px}
 
 /* resources */

@@ -56,6 +56,27 @@
     b.classList.add('on'); resFilter = b.dataset.c; renderRes();
   });
 
+  // ---- people (data: assets/js/members.js) ----
+  function renderPeople(){
+    const hasPhoto = (p) => p.photo && p.photo.trim();
+    const card = (p) => {
+      const ko = p.ko || p.en, en = p.en || p.ko;
+      const ini = (en || '?').trim().charAt(0).toUpperCase();
+      const img = hasPhoto(p)
+        ? `<img src="${p.photo.startsWith('assets/') || p.photo.startsWith('http') ? p.photo : 'assets/img/members/' + p.photo}" alt="${en}">`
+        : `<div class="avatar">${ini}</div>`;
+      const sub = (p.topic_ko || p.topic_en) ? `<p class="topic"><span lang="ko">${p.topic_ko || p.topic_en}</span><span lang="en">${p.topic_en || p.topic_ko}</span></p>` : '';
+      const mail = p.email ? `<p class="mail"><a href="mailto:${p.email}">${p.email}</a></p>` : '';
+      const link = p.link ? `<p class="mail"><a href="${p.link}" target="_blank" rel="noopener">Profile ↗</a></p>` : '';
+      return `<div class="card person">${img}<h3><span lang="ko">${ko}</span><span lang="en">${en}</span></h3>${sub}${mail}${link}</div>`;
+    };
+    $('#peopleList').innerHTML = ROLES.map(r => {
+      const list = MEMBERS.filter(p => p.role === r.id && p.active !== false);
+      if (!list.length) return '';
+      return `<h3 class="sub"><span lang="ko">${r.ko}</span><span lang="en">${r.en}</span> <small>${list.length}</small></h3><div class="grid g4">${list.map(card).join('')}</div>`;
+    }).join('');
+  }
+
   // ---- bilingual lists ----
   const bi = (o) => `<span lang="ko">${o.ko}</span><span lang="en">${o.en}</span>`;
   function renderLists(){
@@ -97,6 +118,7 @@
   document.querySelectorAll('img.zoom').forEach(im => im.onclick = () => { $('#lbImg').src = im.src; $('#lb').classList.add('open'); });
 
   renderLists();
+  renderPeople();
   renderPubs();
   renderRes();
 })();
