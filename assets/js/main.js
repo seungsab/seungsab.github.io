@@ -60,12 +60,40 @@
   const bi = (o) => `<span lang="ko">${o.ko}</span><span lang="en">${o.en}</span>`;
   function renderLists(){
     $('#grantList').innerHTML = GRANTS.map(g =>
-      `<li><div class="d">${g.period}</div><div>${bi(g)}<div class="meta">${g.agency} · ${g.pi}</div></div></li>`).join('');
-    $('#actList').innerHTML = ACTIVITIES.map(a => `<li style="grid-template-columns:1fr">${bi(a)}</li>`).join('');
+      `<li><div class="d">${g.period}</div><div>${bi(g)}<div class="meta">${[g.agency, g.pi].filter(Boolean).join(" · ")}</div></div></li>`).join('');
+    const dated = (a) => `<li><div class="d">${a.d}</div><div>${bi(a)}</div></li>`;
+    $('#actList').innerHTML = ACTIVITIES.map(dated).join('');
+    $('#awardList').innerHTML = AWARDS.map(dated).join('');
+    $('#techList').innerHTML = TECH.map(dated).join('');
     $('#mediaList').innerHTML = MEDIA.map(m =>
       `<li><div class="d">${m.date}</div><div><a href="${m.u}" target="_blank" rel="noopener">${m.t}</a></div></li>`).join('');
     $('#newsList').innerHTML = NEWS.map(n => `<li><div class="d">${n.date}</div><div>${bi(n)}</div></li>`).join('');
   }
+
+  // ---- overview slide viewer ----
+  const SLIDES = [
+    { src: 'assets/img/slide1.jpg', ko: '연구실 소개', en: 'Lab introduction' },
+    { src: 'assets/img/slide2.jpg', ko: '관심 연구', en: 'Research interests' },
+    { src: 'assets/img/slide3.jpg', ko: '연구 내용', en: 'Research content' },
+  ];
+  let cur = 0;
+  function showSlide(i){
+    cur = (i + SLIDES.length) % SLIDES.length;
+    const s = SLIDES[cur];
+    $('#vImg').src = s.src; $('#vImg').alt = s.ko + ' / ' + s.en;
+    $('#vCap').innerHTML = `<span lang="ko">${cur + 1} / ${SLIDES.length} · ${s.ko}</span><span lang="en">${cur + 1} / ${SLIDES.length} · ${s.en}</span>`;
+    document.querySelectorAll('#thumbs button').forEach((b, k) => b.classList.toggle('on', k === cur));
+  }
+  $('#viewer .prev').onclick = () => showSlide(cur - 1);
+  $('#viewer .next').onclick = () => showSlide(cur + 1);
+  document.querySelectorAll('#thumbs button').forEach(b => b.onclick = () => showSlide(+b.dataset.i));
+  $('#vImg').onclick = () => { $('#lbImg').src = SLIDES[cur].src; $('#lb').classList.add('open'); };
+  $('#lb').onclick = () => $('#lb').classList.remove('open');
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') $('#lb').classList.remove('open');
+    if ($('#lb').classList.contains('open')) { if (e.key === 'ArrowRight') { showSlide(cur + 1); $('#lbImg').src = SLIDES[cur].src; } if (e.key === 'ArrowLeft') { showSlide(cur - 1); $('#lbImg').src = SLIDES[cur].src; } }
+  });
+  showSlide(0);
 
   renderLists();
   renderPubs();
