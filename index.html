@@ -1,4 +1,184 @@
-Hello
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DBSIS Lab · 데이터 기반 구조 지능 시스템 연구실</title>
+<meta name="description" content="세종대학교 건설환경공학과 데이터 기반 구조 지능 시스템 연구실(DBSIS Lab) — 구조공학 문제 해결을 위한 데이터 과학의 접목">
+<script>
+  try{var l=localStorage.getItem('lang');if(l)document.documentElement.lang=l;var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
 
-For making Homepage!
-https://brunch.co.kr/@everiwon/42
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="#home"><span class="dot"></span><span><b>DBSIS</b> Lab</span></a>
+  <nav>
+    <a href="#about"><span lang="ko">소개</span><span lang="en">About</span></a>
+    <a href="#research"><span lang="ko">연구</span><span lang="en">Research</span></a>
+    <a href="#publications"><span lang="ko">논문·특허</span><span lang="en">Publications</span></a>
+    <a href="#projects"><span lang="ko">과제</span><span lang="en">Projects</span></a>
+    <a href="#people"><span lang="ko">구성원</span><span lang="en">People</span></a>
+    <a href="#news"><span lang="ko">소식</span><span lang="en">News</span></a>
+    <a href="#join"><span lang="ko">모집</span><span lang="en">Join Us</span></a>
+    <a href="#contact"><span lang="ko">연락처</span><span lang="en">Contact</span></a>
+  </nav>
+  <div class="tools">
+    <button class="btn-s" id="langBtn" aria-label="Language">KO | EN</button>
+    <button class="btn-s" id="themeBtn" aria-label="Theme">◐</button>
+  </div>
+</div></header>
+
+<!-- HOME -->
+<div class="hero" id="home"><div class="wrap">
+  <div class="kicker">Sejong University · Civil &amp; Environmental Engineering</div>
+  <h1><span lang="ko">데이터 기반 구조 지능 시스템 연구실</span><span lang="en">Data-Based Structural Intelligence System Lab</span></h1>
+  <p class="sub"><span lang="ko">구조공학적 문제 해결을 위한 데이터 과학의 접목 — 다양한 데이터에 대한 분석·예측·의사결정을 위한 디지털 혁신 기술의 융합으로 건설 인프라 융합기술을 개발합니다.</span>
+  <span lang="en">Bringing data science to structural engineering — fusing digital technologies for analysis, prediction and decision-making on diverse data to develop next-generation construction-infrastructure technologies.</span></p>
+  <div class="cta">
+    <a class="btn gold" href="#research"><span lang="ko">연구 분야 보기</span><span lang="en">Explore Research</span></a>
+    <a class="btn line" href="#join"><span lang="ko">연구실 참여 안내</span><span lang="en">Join Us</span></a>
+  </div>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+  <h2 class="sec"><span lang="ko">연구실 소개</span><span lang="en">About the Lab</span></h2>
+  <p class="lead"><span lang="ko">건설구조 분야의 지식을 바탕으로 다양한 데이터(정보)에 대한 분석·예측·의사결정을 위한 디지털 혁신 기술의 융합을 통해 건설 인프라 융합기술을 개발합니다. 설계·시공·유지관리 분야에서 지속적으로 생성되는 데이터를 효율적으로 분석·자동화하고 모델링하는 연구를 수행하며, 새로운 미래 건설기술 개발에 집중하고 있습니다.</span>
+  <span lang="en">Building on structural-engineering knowledge, we develop construction-infrastructure technologies by fusing digital innovations for analysis, prediction and decision-making on diverse data. We automate efficient analysis and modeling of the data continuously generated in design, construction and maintenance, and focus on new future construction technologies.</span></p>
+
+  <div class="grid g3">
+    <div class="card pillar"><div class="fig"><img src="assets/img/r-structure-1.jpg" alt="Transfer function"><img src="assets/img/r-structure-2.jpg" alt="PSD peak picking and truss model"></div>
+      <div class="body"><h3><span lang="ko">구조공학 도메인 지식</span><span lang="en">Structural Engineering Domain Knowledge</span></h3>
+      <p><span lang="ko">대형 구조물 거동에 대한 이해 — 진동·모달 해석, 케이블·교량 거동 등 물리 지식을 데이터 분석에 반영합니다.</span><span lang="en">Understanding the behavior of large structures — physics such as vibration, modal and cable/bridge behavior is built into data analysis.</span></p></div></div>
+    <div class="card pillar"><div class="fig"><img src="assets/img/r-data-1.jpg" alt="Machine learning map"><img src="assets/img/r-data-2.jpg" alt="Kernel and regression figures"></div>
+      <div class="body"><h3><span lang="ko">사물인터넷 및 데이터 과학</span><span lang="en">IoT &amp; Data Science</span></h3>
+      <p><span lang="ko">데이터 분석 및 기계학습(AI) — 센서 데이터의 이상 탐지, 클러스터링, 커널 기반 학습을 수행합니다.</span><span lang="en">Data analytics and machine learning (AI) — anomaly detection, clustering and kernel-based learning on sensor data.</span></p></div></div>
+    <div class="card pillar"><div class="fig"><img src="assets/img/r-sci-1.jpg" alt="Uncertainty quantification"><img src="assets/img/r-sci-2.jpg" alt="Combined predictive density"></div>
+      <div class="body"><h3><span lang="ko">과학 컴퓨팅</span><span lang="en">Scientific Computing</span></h3>
+      <p><span lang="ko">시뮬레이션 기반 의사결정 — 불확실성 정량화, 베이지안 추론, 대리모델로 신뢰성 있는 예측을 제공합니다.</span><span lang="en">Simulation-based decision-making — uncertainty quantification, Bayesian inference and surrogate models for reliable prediction.</span></p></div></div>
+  </div>
+
+  <div class="about" style="margin-top:44px">
+    <div><img class="photo" src="assets/img/profile.jpg" alt="Seung-Seop Jin"></div>
+    <div>
+      <h3 style="margin:0;font-size:22px"><span lang="ko">진승섭 교수</span><span lang="en">Prof. Seung-Seop Jin</span></h3>
+      <div class="note" style="margin:2px 0 8px"><span lang="ko">세종대학교 건설환경공학과 조교수 (2023.09 ~ 현재)</span><span lang="en">Assistant Professor, Dept. of Civil and Environmental Engineering, Sejong University (Sep 2023 – present)</span></div>
+      <ul class="facts">
+        <li><b><span lang="ko">학력</span><span lang="en">Education</span></b> Ph.D. 2016 · M.S.E. 2011 KAIST (CEE) · B.S.E. 2009 Hanyang Univ.</li>
+        <li><b><span lang="ko">경력</span><span lang="en">Career</span></b> KICT Senior Researcher (2018–2024) · KAIST Post-doc (2016–2018)</li>
+        <li><b><span lang="ko">학술활동</span><span lang="en">Service</span></b> Editorial Board, Int. J. of Concrete Structures and Materials (2021–)</li>
+        <li><b><span lang="ko">수상</span><span lang="en">Awards</span></b> NST Chairperson's Commendation (2022.06) · KICT Best Paper in Year-end Award (2022.01)</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- RESEARCH -->
+<section id="research" class="alt"><div class="wrap">
+  <h2 class="sec"><span lang="ko">연구 분야</span><span lang="en">Research</span></h2>
+  <p class="lead"><span lang="ko">선제적 유지관리(Proactive Maintenance)를 목표로, 데이터 획득 → 자율 모니터링 → 데이터·모델 융합 기반 성능 예측과 의사결정 지원까지 이어지는 연구를 수행합니다.</span>
+  <span lang="en">Toward proactive maintenance, our work spans advanced data acquisition, autonomous monitoring, and data-model fusion for performance prognosis and decision support.</span></p>
+  <div class="grid g2">
+    <div class="card theme"><div class="num">1</div><div>
+      <h3><span lang="ko">스마트 센싱과 데이터 융합</span><span lang="en">Smart Sensing &amp; Data Fusion</span></h3>
+      <p><span lang="ko">광섬유 센서(FBG, 분포형)와 무선 스마트 센서로 인프라를 계측하고, 이종 센서를 다중 충실도 가우시안 프로세스로 융합합니다.</span><span lang="en">Optical-fiber (FBG, distributed) and wireless smart sensing, with multi-fidelity Gaussian-process fusion of heterogeneous sensors.</span></p>
+      <ul><li>Point + distributed strain data-fusion (MSSP 2021)</li><li>FBG &amp; DTS stay-cable strain monitoring (Eng. Struct.)</li></ul></div></div>
+    <div class="card theme"><div class="num">2</div><div>
+      <h3><span lang="ko">자율 모니터링과 비파괴 검사</span><span lang="en">Autonomous Monitoring &amp; NDT</span></h3>
+      <p><span lang="ko">사람의 개입 없는 모니터링을 위해 도메인 지식과 능동학습을 결합합니다. 사장교 케이블 자동 첨두 추출, 충격탄성파·비접촉 초음파 검사 자동화 등.</span><span lang="en">Combining domain knowledge with active learning for human-free monitoring: automated stay-cable peak picking, autonomous impact-echo and air-coupled ultrasonic inspection.</span></p>
+      <ul><li>GP active learning for impact-echo (Autom. Constr. 2022)</li><li>Online anomaly detection for quay walls (Eng. Struct. 2025)</li></ul></div></div>
+    <div class="card theme"><div class="num">3</div><div>
+      <h3><span lang="ko">역해석·모델 업데이팅·디지털 트윈</span><span lang="en">Inverse Analysis, Model Updating &amp; Digital Twin</span></h3>
+      <p><span lang="ko">실시간 계측 데이터를 통합한 역해석과 유한요소모델 업데이팅, 대리모델 기반 최적화로 디지털 트윈 시공·관리 방법론을 개발합니다.</span><span lang="en">Real-time data-integrated inverse analysis, FE model updating and surrogate-based optimization toward digital-twin construction and management.</span></p>
+      <ul><li>KRISS digital-twin construction (2025–2027)</li><li>Surrogate modeling &amp; kernel learning (ASOC, SMO)</li></ul></div></div>
+    <div class="card theme"><div class="num">4</div><div>
+      <h3><span lang="ko">불확실성 정량화·확률 기반 평가</span><span lang="en">Uncertainty Quantification &amp; Probabilistic Assessment</span></h3>
+      <p><span lang="ko">베이지안 추론, MCMC, 라틴 하이퍼큐브·준몬테카를로 샘플링으로 구조물·원전 응답과 위험도를 평가하고, 예지 보전(PHM)에 적용합니다.</span><span lang="en">Bayesian inference, MCMC and (quasi-)Monte Carlo sampling for response and risk assessment of structures and nuclear plants, applied to PHM.</span></p>
+      <ul><li>Adaptive MCMC for Bayesian inference (SIE 2019)</li><li>Progressive LHS for probabilistic risk assessment (2024)</li></ul></div></div>
+  </div>
+  <p class="note"><span lang="ko">응용 분야: 교량·케이블, 콘크리트 구조, 항만(케이슨), 원자력 설비(가속도계 신호·피복관 와전류 검사) 등.</span><span lang="en">Applications: bridges and cables, concrete structures, port (caisson) structures, nuclear facilities (accelerometer signals, cladding eddy-current testing).</span></p>
+  <div style="margin-top:10px">
+    <span class="pill">Wireless Smart Sensor</span><span class="pill">Optical Fiber Sensing</span><span class="pill">Gaussian Process</span><span class="pill">Anomaly Detection</span><span class="pill">System Identification</span><span class="pill">PHM</span><span class="pill">Surrogate Modeling</span><span class="pill">Bayesian / UQ</span>
+  </div>
+</div></section>
+
+<!-- PUBLICATIONS -->
+<section id="publications"><div class="wrap">
+  <h2 class="sec"><span lang="ko">논문 · 특허</span><span lang="en">Publications &amp; Patents</span></h2>
+  <p class="lead"><span lang="ko">국제 SCI(E) 저널 34편(게재), 국내 저널 6편, 국제 특허 2건, 국내 특허 24건 등록. 아래는 주요 목록입니다. * = 교신저자</span>
+  <span lang="en">34 SCI(E) journal papers, 6 domestic papers, 2 international and 24 domestic registered patents. Selected list below. * = corresponding author</span></p>
+  <div class="filters">
+    <button class="chip on" data-t="all">All</button>
+    <button class="chip" data-t="j">SCI(E)</button>
+    <button class="chip" data-t="d"><span lang="ko">국내 저널</span><span lang="en">Domestic</span></button>
+    <button class="chip" data-t="p"><span lang="ko">특허</span><span lang="en">Patents</span></button>
+    <input id="q" type="search" placeholder="Search title / journal / author…">
+  </div>
+  <div class="count" id="pubCount"></div>
+  <div id="pubList"></div>
+  <p class="note"><span lang="ko">국내 특허는 최근 등록분 일부만 표시했습니다. 전체 목록은 CV 참고.</span><span lang="en">Only recent domestic patents are listed; see CV for the full list.</span></p>
+</div></section>
+
+<!-- PROJECTS -->
+<section id="projects" class="alt"><div class="wrap">
+  <h2 class="sec"><span lang="ko">연구과제 · 대외활동</span><span lang="en">Projects &amp; Service</span></h2>
+  <div class="grid g2" style="align-items:start">
+    <div><h3><span lang="ko">연구과제</span><span lang="en">Grants</span></h3><ul class="tl grant" id="grantList"></ul></div>
+    <div>
+      <h3><span lang="ko">대외활동</span><span lang="en">Service &amp; Committees</span></h3><ul class="tl" id="actList"></ul>
+      <h3 style="margin-top:28px"><span lang="ko">언론 보도</span><span lang="en">Media Coverage</span></h3><ul class="tl" id="mediaList"></ul>
+      <h3 style="margin-top:28px"><span lang="ko">기술이전</span><span lang="en">Technology Transfer</span></h3>
+      <p class="note" style="margin-top:4px"><span lang="ko">도메인지식 기반 모드차수 자동산출 프로그램 (케이블 장력 추정), 통상실시 계약, 2024.07</span><span lang="en">Domain-knowledge-based modal-order identification program for cable tension estimation, non-exclusive license, Jul 2024</span></p>
+    </div>
+  </div>
+</div></section>
+
+<!-- PEOPLE -->
+<section id="people"><div class="wrap">
+  <h2 class="sec"><span lang="ko">구성원</span><span lang="en">People</span></h2>
+  <div class="grid g4">
+    <div class="card person"><img src="assets/img/profile.jpg" alt="Prof. Jin"><h3><span lang="ko">진승섭</span><span lang="en">Seung-Seop Jin</span></h3><p><span lang="ko">지도교수 · Assistant Professor</span><span lang="en">Principal Investigator</span></p><p style="margin-top:6px"><a href="mailto:seungsab@sejong.ac.kr">seungsab@sejong.ac.kr</a></p></div>
+    <div class="card person empty"><div><span lang="ko">대학원생·학부연구생<br>정보를 추가해 주세요<br><small>(<code>index.html</code> People 섹션)</small></span><span lang="en">Graduate / undergraduate members<br>to be added</span></div></div>
+  </div>
+  <p class="note"><span lang="ko">구성원 사진·이름·연구 주제는 카드를 복사해 추가하면 됩니다.</span><span lang="en">Copy a card to add a member with photo, name and topic.</span></p>
+</div></section>
+
+<!-- NEWS -->
+<section id="news" class="alt"><div class="wrap">
+  <h2 class="sec"><span lang="ko">소식</span><span lang="en">News</span></h2>
+  <ul class="tl" id="newsList"></ul>
+</div></section>
+
+<!-- JOIN -->
+<section id="join"><div class="wrap">
+  <h2 class="sec"><span lang="ko">연구실 참여 안내</span><span lang="en">Join Us</span></h2>
+  <p class="lead"><span lang="ko">구조공학 문제를 데이터 과학으로 풀어 보고 싶은 대학원생·학부연구생을 환영합니다. 관심 분야와 간단한 이력을 이메일로 보내 주세요.</span>
+  <span lang="en">We welcome graduate and undergraduate students interested in solving structural-engineering problems with data science. Please email your interests and a brief CV.</span></p>
+  <div class="grid g3">
+    <div class="card"><h3><span lang="ko">이런 분이면 좋아요</span><span lang="en">Good fit</span></h3><p><span lang="ko">구조·진동·콘크리트 기초 + 프로그래밍(Python/MATLAB)과 머신러닝·확률통계에 관심 있는 분</span><span lang="en">Background in structures/vibration/concrete plus interest in programming (Python/MATLAB), machine learning and statistics.</span></p></div>
+    <div class="card"><h3><span lang="ko">배우게 되는 것</span><span lang="en">What you will learn</span></h3><p><span lang="ko">센서 데이터 분석, 가우시안 프로세스, 베이지안 추론, 대리모델, 역해석, 논문 작성</span><span lang="en">Sensor-data analytics, Gaussian processes, Bayesian inference, surrogate models, inverse analysis, paper writing.</span></p></div>
+    <div class="card"><h3><span lang="ko">지원 방법</span><span lang="en">How to apply</span></h3><p><span lang="ko">seungsab@sejong.ac.kr 로 성적·이력서·관심 주제를 보내 주세요. (모집 시기·인원은 별도 공지)</span><span lang="en">Email seungsab@sejong.ac.kr with transcript, CV and topics of interest. (Openings announced separately.)</span></p></div>
+  </div>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact" class="alt"><div class="wrap">
+  <h2 class="sec"><span lang="ko">연락처</span><span lang="en">Contact</span></h2>
+  <div class="card">
+    <p style="color:var(--text)"><b>DBSIS Lab</b> — Department of Civil and Environmental Engineering, Sejong University<br>
+    209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea<br>
+    <span lang="ko">서울특별시 광진구 능동로 209 세종대학교 건설환경공학과</span><br>
+    E-mail: <a href="mailto:seungsab@sejong.ac.kr">seungsab@sejong.ac.kr</a></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  © <span id="yr"></span> DBSIS Lab, Sejong University. · <a href="https://github.com/seungsab/seungsab.github.io">GitHub</a>
+</div></footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

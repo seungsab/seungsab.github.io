@@ -1,0 +1,99 @@
+/* DBSIS Lab 데이터 파일 — 논문·과제·소식은 이 파일만 고치면 사이트에 반영됩니다.
+   출처: CV_SSJin_20261122.docx (연도·권호는 CV 표기 그대로) */
+
+const PUBS = [
+  // t: j = 국제 SCI(E) 저널, d = 국내 저널, p = 특허
+  { y: "Under review", t: "j", c: "S.S. Jin and H.J. Choi*, “Distance-Efficient Gaussian Process Active Learning with Bandit-based Adaptive Scheduling for Autonomous Impact Echo Inspection”, Under Review." },
+  { y: 2027, t: "j", c: "S.S. Jin*, S.T. Kim, Y.S. Park, Y.H. Park and S.H. Park, “Quantifying the Limits of Single-Point Temperature Compensation for Stay-Cable Strain Monitoring with In-Strand Co-Located FBG and Distributed Temperature Sensing”, <i>Engineering Structures</i>, 372, 124172." },
+  { y: 2027, t: "j", c: "S.S. Jin, J.W. Park, W.J. Choi and J.B. Lee*, “Specimen-Level Evaluation of Machine-Learning-Based Eddy-Current Testing for Chromium Coating Thickness Estimation in Accident-Tolerant Fuel Cladding”, <i>Nuclear Engineering and Technology</i>, 59, 104845." },
+  { y: 2026, t: "j", c: "S.S. Jin, R.R. Kim, Y.S. Park, and J.Y. Min*, “Fully automated air-coupled ultrasonic inspection of concrete infrastructure via multi-sensor time-warping alignment”, <i>Computer-Aided Civil and Infrastructure Engineering</i>, 50, 1001148." },
+  { y: 2025, t: "j", c: "S.S. Jin, T.R. Park and Y.S. Park*, “Domain Knowledge-Informed Robust Modal Order Identification for Stay-Cables using Historical Data under Varying Excitation Conditions”, <i>Structures</i>, 82, 110751." },
+  { y: 2025, t: "j", c: "T.M. Lee, S.S. Jin and J.Y. Min*, “Online anomaly detection for long-term structural health monitoring of caisson quay walls”, <i>Engineering Structures</i>, 323, 119197." },
+  { y: 2025, t: "j", c: "H.K. Ju, S.S. Jin and H.J. Jung*, “Efficient estimation of structural response distribution for nonlinearly behaved nuclear power plant structures”, <i>Earthquakes and Structures</i>, 28(6), 479-487." },
+  { y: 2024, t: "j", c: "S.S. Jin, G.G. Kim, S.Y. Kwag*, and S.H. Eem*, “Feasibility Study of Progressive Latin Hypercube Sampling and Quasi-Monte Carlo Simulation for Probabilistic Risk Assessment”, <i>Geomatics, Natural Hazards and Risk</i>, 15(1), 2425185." },
+  { y: 2024, t: "j", c: "S.W. Jung, S.S. Jin and S.H. Sim*, “Modal property-based data anomaly detection method for autonomous stay-cable monitoring system in cable-stayed bridges”, <i>Structural Control and Health Monitoring</i>, 2024, 8565150." },
+  { y: 2023, t: "j", c: "R.R. Kim, J.Y. Min*, J.S. Lee and S.S. Jin, “Development of Bayesian regularized artificial neural network for airborne chlorides estimation”, <i>Construction and Building Materials</i>, 20, 131361." },
+  { y: 2023, t: "j", c: "E.B. Koh, S.S. Jin and R.E. Kim*, “Physical interpretation of concrete crack images from feature estimation and classification”, <i>Smart Structures and Systems</i>, 30(4), 385-395." },
+  { y: 2022, t: "j", c: "S.S. Jin, J.Y. Hong and H.J. Choi*, “Gaussian Process-Assisted Active Learning for Autonomous Data Acquisition of Impact Echo”, <i>Automation in Construction</i>, 139, 104269." },
+  { y: 2021, t: "j", c: "S.S. Jin*, “Accelerating Gaussian Process Surrogate modeling using Compositional Kernel Learning and Multi-stage Sampling framework”, <i>Applied Soft Computing</i>, 104, 106909." },
+  { y: 2021, t: "j", c: "S.S. Jin, S.H. Jeong*, S.H. Sim, D.W. Seo and Y.S. Park, “Fully automated peak-picking method for an autonomous stay-cable monitoring system in cable-stayed bridges”, <i>Automation in Construction</i>, 126, 103628." },
+  { y: 2021, t: "j", c: "S.S. Jin*, S.T. Kim and Y.H. Park, “Combining point and distributed strain sensor for complementary data-fusion: A multi-fidelity approach”, <i>Mechanical Systems and Signal Processing</i>, 157, 107725." },
+  { y: 2021, t: "j", c: "S.S. Jin*, Y.S. Park, S.T. Kim and Y.H. Park, “Model updating based on mixed-integer nonlinear programming under model-form uncertainty in finite element model”, <i>Engineering with Computers</i>, 37, 3699-3725." },
+  { y: 2021, t: "j", c: "S.T. Kim, H.J. Yoon, Y.H. Park*, S.S. Jin, S.B. Shin and S.M. Yoon, “Smart Sensing of PSC Girders Using a PC Strand with a Built-in Optical Fiber Sensor”, <i>Applied Science</i>, 11, 359." },
+  { y: 2020, t: "j", c: "S.L. Cha* and S.S. Jin, “Prediction of thermal stresses in mass concrete structures with experimental and analytical results”, <i>Construction and Building Materials</i>, 258, 120367." },
+  { y: 2020, t: "j", c: "S.S. Jin*, “Compositional kernel learning using tree-based genetic programming for Gaussian process regression”, <i>Structural and Multidisciplinary Optimization</i>, 62, 1313-1351." },
+  { y: 2020, t: "j", c: "G.Y. Lee, S.S. Jin and Y.H. Park*, “A natural frequency sensitivity-based stabilization in spectral stochastic finite element method for frequency response analysis”, <i>Structural Engineering and Mechanics</i>, 75(3), 311-325." },
+  { y: 2020, t: "j", c: "H.Y. Kim*, K.T. Koh, Y.J. You, G.S. Ryu, D.W. Seo, S.S. Jin, G.H. Ahn, and J.H. Nam, “Load-deflection behaviour of concrete slab-type elements casted on stay-in-place TRC formwork”, <i>Composite Structures</i>, 244, 12310." },
+  { y: 2020, t: "j", c: "S.L. Cha, S.S. Jin, and J.K. Kim*, “Analysis of mass concrete structures with concrete properties by thermal stress device – part II: verification”, <i>Magazine of Concrete Research</i>, 72(8), 392-411." },
+  { y: 2019, t: "j", c: "S.S. Jin*, “Bayesian inference using generalized likelihood for non-traditional residuals”, <i>Engineering Structures</i>, 188, 613-626." },
+  { y: 2019, t: "j", c: "S.S. Jin*, H.K. Ju and H.J. Jung, “Adaptive Markov Chain Monte Carlo algorithms for Bayesian Inference: Recent Advances and Comparative Study”, <i>Structure and Infrastructure Engineering</i>, 15(11), 1548-1565." },
+  { y: 2019, t: "j", c: "S.H. Kim, N. Kim, Y.S. Park, and S.S. Jin*, “A Sequential Framework for Improving Identifiability of FE Model Updating using Static and Dynamic Data”, <i>Sensors</i>, 19." },
+  { y: 2018, t: "j", c: "S.S. Jin*, S.L. Cha and H.J. Jung, “Improvement of concrete creep prediction with probabilistic forecasting method under model uncertainty”, <i>Construction and Building Materials</i>, 184, 617-633." },
+  { y: 2018, t: "j", c: "S.L. Cha, S.S. Jin, G.H. An and J.K. Kim*, “A prediction approach of concrete properties at early ages by using a thermal stress device”, <i>Construction and Building Materials</i>, 178, 120-134." },
+  { y: 2018, t: "j", c: "Y.M. Hwang, S.L. Cha, S.H. Kim, S.S. Jin* and H.J. Jung*, “The Multiple-Update-Infill Sampling Method Using Minimum Energy Design for Sequential Surrogate Modeling”, <i>Applied Science</i>, 8, 481." },
+  { y: 2018, t: "j", c: "Y.M. Hwang, S.S. Jin, H.Y. Jung, S.H. Kim, J.J. Lee and H.J. Jung*, “Experimental validation of FE model updating based on multi-objective optimization using the surrogate model”, <i>Structural Engineering and Mechanics</i>, 65, 173-181." },
+  { y: 2018, t: "j", c: "S.S. Jin* and H.J. Jung, “Vibration-based damage detection using online-learning algorithm for output-only structural health monitoring”, <i>Structural Health Monitoring</i>, 17(4), 724-746." },
+  { y: 2016, t: "j", c: "S.S. Jin and H.J. Jung*, “Sequential surrogate modeling for efficient finite element model updating”, <i>Computers & Structures</i>, 168, 30-45." },
+  { y: 2016, t: "j", c: "S.S. Jin and H.J. Jung*, “Self-adaptive sampling for sequential surrogate modeling of time-consuming finite element analysis”, <i>Smart Structures and Systems</i>, 17, 611-629." },
+  { y: 2015, t: "j", c: "S.S. Jin, S.J. Cho, and H.J. Jung*, “Adaptive reference updating for vibration-based structural health monitoring under varying environmental conditions”, <i>Computers & Structures</i>, 211-224." },
+  { y: 2014, t: "j", c: "S.S. Jin, S.J. Cho*, H.J. Jung, J.J. Lee, and C.B. Yun, “A new multi-objective approach to finite element model updating”, <i>Journal of Sound and Vibration</i>, 333(11), 2323-2338." },
+  { y: 2014, t: "j", c: "H. Kim, S.S. Jin, S.J. Jang, and H.J. Jung*, “A performance-enhanced energy harvester for low frequency vibration utilizing a corrugated cantilevered beam”, <i>Smart Materials and Structures</i>, 23(3)." },
+
+  // 국내 저널
+  { y: 2024, t: "d", c: "J.Y. Min, Y.S. Park, T.R. Park, Y.S. Kil and S.S. Jin*, “Development of Autonomous Cable Monitoring System of Bridge based on IoT and Domain Knowledge (In Korean)”, <i>Journal of the Korea Institute for Structural Maintenance and Inspection</i>, 28(3), 66-73." },
+  { y: 2023, t: "d", c: "S.S. Jin, J.Y. Min*, Y.T. Kim and R.R. Kim, “Development of Online-learning based Adaptive Anomaly Detection Algorithm for Monitoring Data Analysis on Caisson Type Breakwater (In Korean)”, <i>Journal of Coastal Disaster Prevention</i>, 10(1), 1-12." },
+  { y: 2021, t: "d", c: "J.H. Park, D.Y. Kim, S.H. Sim, J.Y. Hong, H.J. Choi*, S.S. Jin, “Water-cement ratio estimation of cementitious materials using electrochemical impedance spectroscopy and machine learning (In Korean)”, <i>Journal of Korea Concrete Institute</i>, 33(4), 353-361." },
+  { y: 2020, t: "d", c: "Y.S. Park, K.Y. Song, S.S. Jin, Y.H. Park, S.T. Kim*, “Optical Fiber-Based Hybrid Nerve Measurement System for Static and Dynamic Behavior of Structures (In Korean)”, <i>Journal of the Korea Institute for Structural Maintenance and Inspection</i>, 31(6), 545-555." },
+  { y: 2020, t: "d", c: "Y.S. Park, S.S. Jin*, C.H. Yoo, S.T. Kim and Y.H. Park, “Multi-fidelity Data-fusion for Improving Strain accuracy using Optical Fiber Sensors (In Korean)”, <i>KSCE Journal of Civil and Environmental Engineering Research</i>, 40(6), 547-553." },
+  { y: 2019, t: "d", c: "S.L. Cha and S.S. Jin*, “Multi-model Averaging Method for Time-dependent Deformation in Concrete (In Korean)”, <i>Journal of Korea Concrete Institute</i>, 31(6), 545-555." },
+
+  // 특허 (국제 등록 2건 + 국내 등록 중 최근 일부)
+  { y: 2021, t: "p", c: "H.Y. Kim, K.T. Koh, G.S. Ryu, G.H. An, D.W. Seo and S.S. Jin, “Anchor pin for placing shotcrete and fixing textile grid and method of construction textile grid reinforced shotcrete using the same”, US 11,193,278 B2 (2021.12.07)." },
+  { y: 2020, t: "p", c: "H.Y. Kim and S.S. Jin, “System and Method for Reinforced concrete structure employing Carbon Fiber Textile grid as both Reinforcement member and Anode”, US 10,822,706 B2 (2020.11.03)." },
+  { y: 2023, t: "p", c: "S.Y. Lee, S.S. Jin, Y.S. Park, N.G. Kim, T.Y. Yoo, J.H. Bae, “와이어 기반의 무인체 위치제어 시스템과 3축 자유도 카메라 시스템을 이용한 교량 하면 점검용 영상 취득 방법”, 제 10-2611929호 (2023.12.05)." },
+  { y: 2023, t: "p", c: "S.S. Jin, Y.S. Park, Y.H. Park, “임의 위치 계측 및 다중 공간분해능 계측이 가능한 분포형 센싱 기법을 활용한 구조물 건전성 모니터링 장치 및 방법”, 제 10-2568815호 (2023.09.14)." },
+  { y: 2023, t: "p", c: "S.S. Jin, “가우시안 프로세스 기반 능동적 학습을 활용한 자율적 비파괴 검사 데이터 획득장치 및 방법”, 제 10-2587012호 (2023.10.04)." },
+  { y: 2022, t: "p", c: "S.S. Jin, D.W. Seo and Y.S. Park, “첨두 자동추출 알고리즘을 이용한 진동법-기반 자동 케이블 모니터링 시스템 및 그 방법”, 제 10-2323526호 (2022.01.04)." },
+  { y: 2021, t: "p", c: "J.Y. Min, S.S. Jin, K.T. Park and H.J. Choi, “비접촉 초음파를 활용한 아스팔트-콘크리트 교면 박리손상 평가 시스템 및 그 방법”, 제 10-2260598호 (2021.05.31)." },
+  { y: 2020, t: "p", c: "S.S. Jin, S.T. Kim and Y.H. Park, “이종 광섬유 센서의 측정결과 융합을 이용한 구조물의 변형률 분포 측정방법 및 장치”, 제 10-2023701호 (2019.09.16)." },
+];
+
+const GRANTS = [
+  { period: "2026.03 – 2031.02", pi: "Co-PI / PI", agency: "NRF",
+    ko: "시공간·구조 데이터 이질성을 위한 혼합효과 기호회귀(MESR) 기반 통합 인프라 관리 프레임워크 개발",
+    en: "Integrated Infrastructure Management Framework Based on Mixed-Effects Symbolic Regression (MESR) for Spatiotemporal and Structural Data Heterogeneity" },
+  { period: "2025.01 – 2027.12", pi: "PI", agency: "KRISS",
+    ko: "실시간 데이터 통합 역해석 기반 디지털 트윈 시공 방법론 개발",
+    en: "Digital Twin Construction Methodology Based on Real-Time Data-Integrated Inverse Analysis" },
+  { period: "2025.11 – 2025.12", pi: "PI", agency: "KICT", ko: "중소규모 노후교량 내하성능평가 (학술용역)", en: "Load-carrying capacity evaluation of small/medium aged bridges (contract research)" },
+  { period: "2025.10 – 2025.12", pi: "PI", agency: "KAERI", ko: "가속도계 기반 RCP 신호분석 및 상태평가를 위한 시간-주파수 변환의 최적 커널 (학술용역)", en: "Optimal time-frequency kernel for accelerometer-based RCP signal analysis and condition assessment" },
+  { period: "2025.03 – 2025.10", pi: "PI", agency: "KAERI", ko: "가속도계 기반 혁신형 SMR 차수 분석 (학술용역)", en: "Accelerometer-based order analysis for innovative SMR" },
+  { period: "2024.05 – 2024.12", pi: "PI", agency: "NIPA", ko: "AIoT 기반 시설물 관리를 위한 SIMaaS 설계 및 개발", en: "Design and development of SIMaaS for AIoT-based facility management" },
+  { period: "2024.04 – 2024.10", pi: "PI", agency: "KICT", ko: "추계론적 부공간 규명법 기반 케이블 모달해석 완전 자동화 기법 개발", en: "Fully automated cable modal analysis based on stochastic subspace identification" },
+  { period: "2020.03 – 2023.02", pi: "PI", agency: "NRF", ko: "인프라 상태평가를 위한 계층적 자기학습 기반 가우시안 프로세스 다중 충실도 데이터 융합", en: "Multi-fidelity data-fusion using Gaussian process based on hierarchical self-learning for infrastructure condition assessment" },
+  { period: "2017.06 – 2018.12", pi: "PI", agency: "KAIA", ko: "콘크리트 시간 의존 변형의 다중모델평균법 및 예측 소프트웨어 개발", en: "Multi-model averaging method and prognosis software for time-dependent deformation of concrete" },
+];
+
+const NEWS = [
+  { date: "2026-03", ko: "NRF 5년 과제(MESR 기반 통합 인프라 관리 프레임워크) 시작", en: "NRF 5-year project on MESR-based integrated infrastructure management begins" },
+  { date: "2025-12", ko: "서울교통공사 임명 (대외활동)", en: "Appointed to a Seoul Metro committee" },
+  { date: "2025-01", ko: "KRISS 디지털 트윈 시공 방법론 과제 시작 (2025–2027)", en: "KRISS digital-twin construction project starts (2025–2027)" },
+  { date: "2024-07", ko: "‘케이블 장력 추정을 위한 도메인지식 기반 모드차수 자동산출 프로그램’ 기술이전", en: "Technology transfer: domain-knowledge-based modal order identification program for cable tension estimation" },
+  { date: "2023-09", ko: "진승섭 교수, 세종대학교 건설환경공학과 부임", en: "Prof. Jin joined the Dept. of Civil and Environmental Engineering, Sejong University" },
+];
+
+const ACTIVITIES = [
+  { ko: "KALIS 위원 위촉 (2024)", en: "KALIS committee member (2024)" },
+  { ko: "국토교통부 중앙건설기술심의위원회 (2025, 2026)", en: "MOLIT Central Construction Technology Review Committee (2025, 2026)" },
+  { ko: "서울교통공사 임명 (2025.12)", en: "Seoul Metro appointment (Dec 2025)" },
+  { ko: "해양수산부 기술자문위원 (2025–2027)", en: "Technical advisory member, Ministry of Oceans and Fisheries (2025–2027)" },
+  { ko: "부산지방국토관리청 위촉 (2025–2027)", en: "Busan Regional Office of Land Management appointment (2025–2027)" },
+  { ko: "인천시 심의위원 (2026–2027)", en: "Incheon City review committee member (2026–2027)" },
+  { ko: "International Journal of Concrete Structures and Materials, Editorial Board (2021–현재)", en: "Editorial Board, International Journal of Concrete Structures and Materials (2021–present)" },
+];
+
+const MEDIA = [
+  { date: "2022.06.16", t: "How Autonomous Non-destructive testing can change the future Construction Scenery", u: "https://www.eurekalert.org/news-releases/956044" },
+  { date: "2021.05.06", t: "AI is not perfect — Domain knowledge is a key in engineering", u: "https://www.eurekalert.org/news-releases/584646" },
+  { date: "2021.04.29", t: "KICT's solution for monitoring massive infrastructures", u: "https://www.eurekalert.org/news-releases/606138" },
+];
