@@ -14,9 +14,9 @@ const ROLES = [
 
 const MEMBERS = [
   { role: "pi", ko: "진승섭", en: "Seung-Seop Jin", topic_ko: "Principal Investigator", topic_en: "Principal Investigator", email: "seungsab@sejong.ac.kr", photo: "assets/img/profile.jpg" },
-  { role: "phd", ko: "히에우", en: "Dao Chi Hieu", topic_ko: "Structural health monitoring, Deep learning, Data processing.", topic_en: "Structural health monitoring, Deep learning, Data processing.", email: "hieudao@sju.ac.kr", photo: "m_930dac52.jpg" },
-  { role: "ms", ko: "정재석", en: "Jaeseok Jung", topic_ko: "구조물 건전성 모니터링,\n결측 데이터 대치,\n이상 탐지", topic_en: "Structural health monitoring, \nMissing data imputation,\nAnomaly detection", email: "jjk3363@naver.com", photo: "m_9899da59.jpg" },
-  { role: "int", ko: "김재헌", en: "Jaeheon Kim", topic_ko: "구조 해석 에이전트", topic_en: "Structural Analysis Agent", email: "Kcjhj1@naver.com", photo: "m_c7087376.jpg" },
-  { role: "ug", ko: "문지혁", en: "Jihyeok Moon", topic_ko: "구조 건전성 모니터링, 대리모델", topic_en: "Structural health monitoring, Surrogate model", email: "albert0430@naver.com", photo: "m_91184350.jpg" },
+  { role: "phd", ko: "히에우", en: "Dao Chi Hieu", topic_ko: "건설환경 분야 패널 데이터 혼합효과 모델링, 딥러닝", topic_en: "Mixed-effect modeling for Panel data in CEE, Deep learning", email: "hieudao@sju.ac.kr", photo: "m_930dac52.jpg" },
+  { role: "ms", ko: "정재석", en: "Jaeseok Jung", topic_ko: "가우시안 프로세스를 활용한 구조물 건전성 모니터링(결측치 대치, 예측 불확실성), 적응적 이상탐지(연속학습)", topic_en: "Structural health monitoring using Gaussian processes (missing data imputation and predictive uncertainty quantification) and adaptive anomaly detection (continual learning)", email: "jjk3363@naver.com", photo: "m_9899da59.jpg" },
+  { role: "int", ko: "김재헌", en: "Jaeheon Kim", topic_ko: "Agentic AI 기반 구조 해석 에이전트, 이종데이터 융합 기법(접촉 + 비접촉)", topic_en: "Agentic AI-based Structural Analysis Agent, Heterogeneous Data Fusion (Contact + Non-Contact)", email: "Kcjhj1@naver.com", photo: "m_c7087376.jpg" },
+  { role: "ug", ko: "문지혁", en: "Jihyeok Moon", topic_ko: "유한요소 모델 업데이팅, 근사대리모델링 및 메타학습", topic_en: "Finite Element Model Updating, Surrogate Modeling and Meta-Learning", email: "albert0430@naver.com", photo: "m_91184350.jpg" },
   { role: "staff", ko: "문혜정" },
 ];
