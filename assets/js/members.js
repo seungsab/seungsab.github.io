@@ -14,7 +14,6 @@ const ROLES = [
 
 const MEMBERS = [
   { role: "pi", ko: "진승섭", en: "Seung-Seop Jin", topic_ko: "Principal Investigator", topic_en: "Principal Investigator", email: "seungsab@sejong.ac.kr", photo: "assets/img/profile.jpg" },
-  { role: "phd", en: "Hieu" },
   { role: "ms", ko: "정재석", en: "Jaeseok Jung", topic_ko: "구조물 건전성 모니터링,\n결측 데이터 대치,\n이상 탐지", topic_en: "Structural health monitoring, \nMissing data imputation,\nAnomaly detection", email: "jjk3363@naver.com", photo: "m_9899da59.jpg" },
   { role: "int", ko: "김재헌", en: "Jaeheon Kim", topic_ko: "구조 해석 에이전트", topic_en: "Structural Analysis Agent", email: "Kcjhj1@naver.com", photo: "m_c7087376.jpg" },
   { role: "ug", ko: "문지혁", en: "Jihyeok Moon", topic_ko: "구조 건전성 모니터링, 대리모델", topic_en: "Structural health monitoring, Surrogate model", email: "albert0430@naver.com", photo: "m_91184350.jpg" },
