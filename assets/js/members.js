@@ -1,5 +1,5 @@
 /* 이 파일은 자동 생성됩니다 — 직접 고치지 마세요.
-   구성원 정보는 D:\SJU\12_DBSIS\Study_Materials\연구실구성원\ 폴더의 docx 파일을 수정한 뒤
+   구성원 정보는 DBSIS_연구실소개\연구실구성원\ 폴더의 docx 파일을 수정한 뒤
    '홈페이지_갱신.bat'을 실행하면 반영됩니다. (사용법: 그 폴더의 README 참고) */
 
 const ROLES = [
@@ -15,7 +15,7 @@ const ROLES = [
 const MEMBERS = [
   { role: "pi", ko: "진승섭", en: "Seung-Seop Jin", topic_ko: "Principal Investigator", topic_en: "Principal Investigator", email: "seungsab@sejong.ac.kr", photo: "assets/img/profile.jpg" },
   { role: "phd", en: "Hieu" },
-  { role: "ms", ko: "정재석" },
+  { role: "ms", ko: "정재석", en: "Jaeseok Jung", topic_ko: "구조물 건전성 모니터링,\n결측 데이터 대치,\n이상 탐지", topic_en: "Structural health monitoring, \nMissing data imputation,\nAnomaly detection", email: "jjk3363@naver.com" },
   { role: "int", ko: "김재헌" },
   { role: "ug", ko: "문지혁", en: "Jihyeok Moon", topic_ko: "구조 건전성 모니터링, 대리모델", topic_en: "Structural health monitoring, Surrogate model", email: "albert0430@naver.com", photo: "m_91184350.jpg" },
   { role: "staff", ko: "문혜정" },
