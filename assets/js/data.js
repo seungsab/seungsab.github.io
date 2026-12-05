@@ -126,6 +126,10 @@ const TECH = [
 /* 학습·연구 자료: 각각 GitHub Pages로 공개된 사이트. cat: r=연구자료, u=학부 강의, g=대학원 강의 */
 const RES_BASE = "https://seungsab.github.io/";
 const RESOURCES = [
+  { cat: "r", repo: "Linear_algebra", ko: "연구에 쓰이는 선형대수", en: "Linear Algebra for Our Research",
+    dko: "행렬·고유값 분해·최소제곱·SVD·정칙화·공분산 행렬 — 학습 자료 6편", den: "Matrices, eigenvalue decomposition, least squares, SVD, regularization and covariance — 6 tutorials" },
+  { cat: "r", repo: "Probability_and_Statistics", ko: "연구에 쓰이는 확률·통계", en: "Probability and Statistics for Our Research",
+    dko: "확률·추정·베이즈 추론·MCMC·가우시안 프로세스·랜덤 신호 — 학습 자료 9편", den: "Probability, estimation, Bayesian inference, MCMC, Gaussian processes and random signals — 9 tutorials" },
   { cat: "r", repo: "femu-study", ko: "구조 FEM 베이지안 역해석 (FEMU)", en: "Bayesian Inverse Analysis for Structural FEM (FEMU)",
     dko: "유한요소모델 개선과 베이지안 역해석 — 학습 자료 13편 + 연구 구상 2편", den: "FE model updating and Bayesian inverse analysis — 13 tutorials + 2 research-idea notes" },
   { cat: "r", repo: "fem-study", ko: "유한요소법: 요소 하나에서 계측과의 비교까지", en: "The Finite Element Method: From One Element to Comparison with Measurement",
